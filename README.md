@@ -8,6 +8,10 @@ Computational biologist with an interest in high-throughput and metagenomic sequ
 ## My skills
 [![My Skills](https://skillicons.dev/icons?i=py,sklearn,r,bash,vscode,anaconda,docker,git,latex,ps)](https://skillicons.dev)
 
+> [!NOTE]
+> <h3>Under Construction</h3>
+>
+> Big changes are currently underway on all repositories, with more to come soon!
 <!--
 **gcabebe/gcabebe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
