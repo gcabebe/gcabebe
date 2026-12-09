@@ -1,4 +1,13 @@
-![Placeholder WELCOME image.](https://github.com/gcabebe/gcabebe/blob/main/github_welcome_placeholder.png)
+<p align="center">
+  <img src="https://github.com/gcabebe/gcabebe/blob/main/Github_welcome.png"/>
+</p>
+
+## About
+Computational biologist with an interest in high-throughput and metagenomic sequencing analysis. Profile picture and welcome banner were drawn by me.
+
+## My skills
+[![My Skills](https://skillicons.dev/icons?i=py,sklearn,r,bash,vscode,anaconda,docker,git,latex,ps)](https://skillicons.dev)
+
 <!--
 **gcabebe/gcabebe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
